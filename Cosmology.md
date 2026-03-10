@@ -1,0 +1,1 @@
+What we know so far is that there will be planets and at least one will be a saturn analogue and probably some sort of habitable world
