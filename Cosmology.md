@@ -1,1 +1,1 @@
-What we know so far is that there will be planets and at least one will be a saturn analogue and probably some sort of habitable world
+What we know so far is that there will be planets and at least one will be a saturn analogue and probably some sort of habitable world. It exists within our universe (or at least one similar enough to be for all intents and purposes identical) and functions basically on most the same laws of physics
