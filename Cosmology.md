@@ -8,8 +8,8 @@ The central star of the system is a G-type (sun-like) star, orbited by 11 planet
 3. Venus
 4. Terra
 5. Mars
-6. Jupiter
-7. Saturn
+6. Saturn
+7. Jupiter
 8. Neptune
 9. Minerva
 10. Caelus
