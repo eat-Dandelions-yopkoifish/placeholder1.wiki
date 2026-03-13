@@ -46,7 +46,8 @@ a sentinel who is selected to move up to the council has to go through a lot of 
 
 if a sentinel meets all six of these criteria they have a good chance of making it onto the council, and someone on the council will move up to the next position.
 
-* the proprietor - 
+* the proprietor - the proprietor is the highest authority within the church, they have complete dominion over the inner and outer workings of the organisation and is believed to have the most potent connection to Saturn.
+very little is actually known about the criteria a council member must reach in order to move up to being the proprietor 
 
 
 ![a4762e_73b7c521febb4a5cb6dd7cc5692f8fde~mv2](https://github.com/user-attachments/assets/24d61bb6-f00e-4135-bd73-87d87d08f372)
