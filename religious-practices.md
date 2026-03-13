@@ -28,8 +28,28 @@ the hierachy of Saturnism and how connected they are to Saturn's energy is as fo
 
 * Sentinels - the sentinels are in charge of the churches and are the only ones authorized to preach at cathedrals, sentinels are former beacons who were chosen by members of the church council for their outstanding efforts, one sentinel will overlook 2-3 churches themselves but they are typically found in cathedrals only making occasional trips to the churches that they oversee as they can remotely monitor them via the churches instant messaging service, sentinels also wear a very thin golden halo around their heads, the halo is formed of an elongated cuboid stretched to form a circle until the front meets the back, while there is no specific circumference of the haloes as each one is custom made to fit the heads of the selected sentinels, the thickness of the haloes is a very heavily enforced 3 x 3 mm.
 
-* The church council - the church council is the 
+* The church council - the church council is the governing body of Saturnism, they have power and authority over the religion and are the ones who select beacons who have the potential to become a sentinel, members of the council are former sentinels who are chosen to replace a member of the council should they pass away or ascend to the next step.
+there are 12 members of the council at all times each one is able to vote on various issues that come before them such as the opening of a new church or the construction of a new cathedral.
+a sentinel who is selected to move up to the council has to go through a lot of scrutiny they are required to fit a certain criteria and meet specific conditions known as "the six pillars" the conditions are a follows:
 
+1. A minimum of 6 years service within the church.
+
+2. no criminal record.
+
+3. completing the panopticon test with flying colours. ( the panopticon test involves the council focusing and observing the daily life and activities of one sentinel without their knowledge, this is because viewing their life while they don't know they're being observed gives the clearest look into their true personality)
+
+4. evidence that they have brought great prosperity to the location where they a situated using the conduction of good fortune.
+
+5. scoring a 60% or above on their community rating form.
+
+6. showing no ill will or selfish tendencies.
+
+if a sentinel meets all six of these criteria they have a good chance of making it onto the council, and someone on the council will move up to the next position.
+
+* the proprietor - 
+
+
+![a4762e_73b7c521febb4a5cb6dd7cc5692f8fde~mv2](https://github.com/user-attachments/assets/24d61bb6-f00e-4135-bd73-87d87d08f372)
 
 ## Practices of Saturnism
 
