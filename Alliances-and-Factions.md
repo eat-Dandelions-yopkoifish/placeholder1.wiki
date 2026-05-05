@@ -1,0 +1,2 @@
+# People's Dominion of Yop
+A totalitarian dictatorship in the truest sense, Yop is one of this world's most oppressive regimes. Every citizen is subject to rigorous surveillance, with any dissent met with violent suppression by military police forces. All resources are precisely allocated by central committees, who chiefly focus on extraction and export, with minimal resources put towards citizenry. These committees are all subservient to the pseudonymous Benefactor.
